@@ -1,0 +1,8 @@
+dist/
+scratch/
+__pycache__/
+*.exe
+*.spec
+.git/
+.vscode/
+*.docx
